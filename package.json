@@ -1,0 +1,28 @@
+{
+  "name": "toy-robot-simulator",
+  "version": "1.0.0",
+  "description": "A CLI-based Toy Robot Simulator written in TypeScript.",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "build": "tsc",
+    "dev": "nodemon --watch src --exec ts-node src/main.ts"
+  },
+  "keywords": [
+    "toy-robot",
+    "typescript",
+    "cli",
+    "simulation"
+  ],
+  "author": "John Michael Baldonado",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "nodemon": "^3.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
